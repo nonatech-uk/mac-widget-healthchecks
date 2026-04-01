@@ -1,0 +1,12 @@
+{
+  "instances": [
+    {
+      "name": "My Instance",
+      "url": "https://healthchecks.example.com",
+      "projects": [
+        { "name": "Project One", "key": "READ_ONLY_API_KEY", "slug": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" },
+        { "name": "Project Two", "key": "READ_ONLY_API_KEY", "slug": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" }
+      ]
+    }
+  ]
+}
